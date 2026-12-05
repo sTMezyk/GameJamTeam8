@@ -21,7 +21,6 @@ public class FOV : MonoBehaviour
         }
         return n;
     }
-   
     void Start()
     {
         mesh=new Mesh();
