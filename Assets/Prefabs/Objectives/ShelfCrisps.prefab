@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 8047971472356733092}
   - component: {fileID: -2513084247809352268}
   - component: {fileID: 3688279032666848990}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: ShelfCrisps
   m_TagString: Untagged
   m_Icon: {fileID: 0}

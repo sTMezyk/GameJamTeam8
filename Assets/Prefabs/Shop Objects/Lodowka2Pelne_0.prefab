@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 2169076135286532609}
   - component: {fileID: 4141831537729793528}
   - component: {fileID: 2011468697691232897}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Lodowka2Pelne_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -136,5 +136,5 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 4, y: 3}
+  m_Size: {x: 4, y: 2}
   m_EdgeRadius: 0

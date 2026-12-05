@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 8047971472356733092}
   - component: {fileID: -2513084247809352268}
   - component: {fileID: -3785240066194000729}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: FridgeMilk
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -188,5 +188,5 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 4, y: 3}
+  m_Size: {x: 4, y: 2.87}
   m_EdgeRadius: 0

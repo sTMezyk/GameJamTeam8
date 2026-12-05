@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 7997076367273687997}
   - component: {fileID: 7117590358364215841}
   - component: {fileID: 6039542256789033851}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Polka1Sklep_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -136,5 +136,5 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 4, y: 2.875}
+  m_Size: {x: 3.75, y: 2.5}
   m_EdgeRadius: 0

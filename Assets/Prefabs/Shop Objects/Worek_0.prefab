@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 1531419979850785969}
   - component: {fileID: 8837985380176944141}
   - component: {fileID: 4271788825015557689}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Worek_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -136,5 +136,5 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.3333334, y: 1.5}
+  m_Size: {x: 1, y: 1.5}
   m_EdgeRadius: 0

@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 2472328171825569718}
   - component: {fileID: 8590395389433675614}
   - component: {fileID: 1910902744125208610}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: SklepPolkaZBoku_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -136,5 +136,5 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.7916667, y: 3.7916667}
+  m_Size: {x: 0.716667, y: 3.71667}
   m_EdgeRadius: 0
