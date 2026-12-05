@@ -16,8 +16,8 @@ public class PlayerMovement : MonoBehaviour
     private void FixedUpdate()
     {  
         _rb.linearVelocity = _input * speed;
-        Vector3 mousePos = Mouse.current.position.ReadValue();
-        fov.SetAimDirection(mousePos);
+        Vector3 mousePos = cam.ScreenToWorldPoint(Mouse.current.position.ReadValue());
+        fov.SetAimDirection(mousePos-transform.position);
         fov.SetOrigin(transform.position);
     }
     

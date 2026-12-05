@@ -64,7 +64,7 @@ public class FOV : MonoBehaviour
         this.origin = origin;
     }
     public void SetAimDirection(Vector3 aimDirection){
-        startingAngle = GetAngleFromVectorFloat(aimDirection) - fov / 2f;
+        startingAngle = GetAngleFromVectorFloat(aimDirection) + fov / 2f;
     }
 }
 
