@@ -1,14 +1,23 @@
 using UnityEngine;
 using System.Collections;
+using System.Collections.Generic;
+
 public class FOV : MonoBehaviour
 {
     private Mesh mesh;
     [SerializeField] private LayerMask layermask;
+    [SerializeField] private LayerMask enemyMask;
+    [SerializeField] private float detectionTime;
     [SerializeField] private float fov = 90f;
     [SerializeField] private float viewDistance = 50;
     [SerializeField] private int rayCount = 50;
+    [SerializeField] private Enemy enemyToTest;
+    [SerializeField] private Transform player; // : )
+    [SerializeField] private SpriteMask SpriteMask;
+    private Dictionary <Enemy, float> _enemiesInFov =new();
     private Vector3 origin;
     private float startingAngle;
+    private Vector3 _aimDirection;
     public static Vector3 GetVectorFromAngle(float angle) {
         float angleRad = angle * (Mathf.PI/180f);
         return new Vector3(Mathf.Cos(angleRad), Mathf.Sin(angleRad));
@@ -38,6 +47,7 @@ public class FOV : MonoBehaviour
         vertices[0] = origin;
         int vertexIndex = 1;
         int triangleIndex = 0;
+        DetectEnemies();
         for(int i = 0; i <= rayCount; i++) {
             Vector3 vertex;
             RaycastHit2D raycastHit2D = Physics2D.Raycast(origin, GetVectorFromAngle(angle), viewDistance, layermask);
@@ -64,7 +74,51 @@ public class FOV : MonoBehaviour
     public void SetOrigin(Vector3 origin){
         this.origin = origin;
     }
-    public void SetAimDirection(Vector3 aimDirection){
+
+    public void DetectEnemies()
+    {
+      Collider2D[] hits = Physics2D.OverlapCircleAll(origin, viewDistance,enemyMask);
+      foreach (Collider2D hit in hits)
+      {
+          Enemy enemy = hit.GetComponent<Enemy>();
+          if (SeeEnemy(enemy))
+          {
+              _enemiesInFov.TryAdd(enemy, 0f);
+          }
+      }
+      List<Enemy> tempList = new List<Enemy>(_enemiesInFov.Keys);
+      foreach (Enemy enemy in tempList)
+      {
+          if (enemy == null || !SeeEnemy(enemy))
+          {
+              _enemiesInFov.Remove(enemy);
+              continue;
+          }
+          
+              _enemiesInFov[enemy]+= Time.deltaTime;
+
+          if (_enemiesInFov[enemy] >= detectionTime)
+          {
+                enemy.StartChase(player.transform);
+                _enemiesInFov.Remove(enemy); //this is dumb
+          }
+      }
+    }
+    public bool SeeEnemy(Enemy enemy)
+    {
+        Vector2 directionToEnemy = enemy.transform.position - origin;
+        float distance = directionToEnemy.magnitude;
+        if (distance > viewDistance) return false;
+        float angle = Vector2.Angle(_aimDirection, directionToEnemy);
+        if (angle > fov / 2f) return false;
+        
+        RaycastHit2D hit = Physics2D.Raycast(origin,directionToEnemy.normalized,distance,layermask);
+        if( hit.collider != null) return false;
+        
+        return true;
+    }
+    public void SetAimDirection(Vector3 aimDirection){  
+        _aimDirection = aimDirection;
         startingAngle = GetAngleFromVectorFloat(aimDirection) + fov / 2f;
     }
 }

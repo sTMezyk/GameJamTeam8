@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -10,7 +11,9 @@ public class Enemy : MonoBehaviour
     [SerializeField] private float goBackSpeed;
     [SerializeField] private bool patrolLoops;
     [SerializeField] private State startingState;
+     private SpriteRenderer _spriteRenderer;
     private Transform _chaseTarget;
+    private bool _canStartChase;
     private Vector2 _target;
     private int _patrolDirection;
     private NavMeshAgent _agent;
@@ -19,6 +22,7 @@ public class Enemy : MonoBehaviour
     private float _chaseTimer;
     private void Awake()
     {
+        _spriteRenderer = GetComponent<SpriteRenderer>();
         _agent = GetComponent<NavMeshAgent>();
         _agent.updateRotation = false;
         _agent.updateUpAxis = false;    
@@ -27,8 +31,13 @@ public class Enemy : MonoBehaviour
         _patrolDirection = 1;   
     }
 
+    public void SetVisibility(bool visible)
+    {
+        _spriteRenderer.enabled = visible;
+    }
     private void Start()
     {
+        SetVisibility(false);
         SetState(startingState);
     }
    
@@ -41,7 +50,7 @@ public class Enemy : MonoBehaviour
 
     private void Chase()
     {
-        if (_chaseTarget == null)
+        if (!_chaseTarget)
         {
             SetState(State.GoingBack);
             return;
@@ -57,24 +66,29 @@ public class Enemy : MonoBehaviour
 
     public void StartChase(Transform target)
     {
+        if (!_canStartChase) return;
         SetState(State.Chase);
         _chaseTarget = target;
     }
+    
     private void SetState(State state)
     {
         switch (state)
         {
             case State.Patrol:
+                _canStartChase = true;
                 _agent.speed = patrolSpeed;
                 _agent.SetDestination(patrolPoints[_currentPatrolPointIndex]); 
                 _enemyState = State.Patrol;
                 break;
             case State.Chase:
+                _canStartChase = false;
                 _agent.speed = chaseSpeed;
                 _chaseTimer = chaseTime;
                 _enemyState = State.Chase;
                 break;
             case State.GoingBack:
+                _canStartChase = false;
                 _agent.speed = goBackSpeed;
                 _agent.SetDestination(patrolPoints[_currentPatrolPointIndex]);
                 _enemyState = State.GoingBack;
@@ -96,6 +110,7 @@ public class Enemy : MonoBehaviour
                 CheckIfBack();
                 break;
         }
+        Debug.Log(_enemyState); //toDelete
     }
 
     private void CheckIfBack()
@@ -139,5 +154,13 @@ public class Enemy : MonoBehaviour
             _target = patrolPoints[_currentPatrolPointIndex];
             _agent.SetDestination(_target);
         }
+    }
+
+    void OnCollisionEnter2D(Collision2D other)
+    {
+        if (other.gameObject.CompareTag("Player"))
+        {
+            //gameOver
+        }   
     }
 }
