@@ -7,6 +7,8 @@ public class FOV : MonoBehaviour
     [SerializeField] private float fov = 90f;
     [SerializeField] private float viewDistance = 50;
     [SerializeField] private int rayCount = 50;
+    private Vector3 origin;
+    private float startingAngle;
     public static Vector3 GetVectorFromAngle(float angle) {
         float angleRad = angle * (Mathf.PI/180f);
         return new Vector3(Mathf.Cos(angleRad), Mathf.Sin(angleRad));
@@ -26,14 +28,14 @@ public class FOV : MonoBehaviour
         GetComponent<MeshFilter>().mesh=mesh;
     }
 
-    void Update()
+    void LateUpdate()
     {
-        Vector3 origin = Vector3.zero;
-        float angle = 0f;
+        float angle = startingAngle;
         float angleIncrease = fov/rayCount;
         Vector3[] vertices = new Vector3[rayCount+1+1];
         Vector2[] uv= new Vector2[vertices.Length];
         int[] triangles=new int[rayCount * 3];
+        vertices[0] = origin;
         int vertexIndex = 1;
         int triangleIndex = 0;
         for(int i = 0; i <= rayCount; i++) {
