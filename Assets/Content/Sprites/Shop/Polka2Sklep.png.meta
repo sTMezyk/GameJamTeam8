@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: bad5baa2bb00c6a48a059836d60a8811
+guid: f3eea5d330540914f921c40fb6fa3089
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3177280699256729068
-    second: GameJamSklepPodloga2_0
+      213: 2676179507525009053
+    second: Polka2Sklep_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: GameJamSklepPodloga2_0
+      name: Polka2Sklep_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
-        width: 24
-        height: 24
+        y: 3
+        width: 96
+        height: 69
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4121919b90808e3d0800000000000000
-      internalID: -3177280699256729068
+      spriteID: d9e35354513b32520800000000000000
+      internalID: 2676179507525009053
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      GameJamSklepPodloga2_0: -3177280699256729068
+      Polka2Sklep_0: 2676179507525009053
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
