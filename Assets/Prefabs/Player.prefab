@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 2185213512195523408}
   - component: {fileID: 5945414765181084}
   - component: {fileID: 8655694098121069977}
+  - component: {fileID: 5576660431292454700}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -274,3 +275,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   speed: 6
+  acceleration: 50
+  deceleration: 65
+  fov: {fileID: 0}
+--- !u!114 &5576660431292454700
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8348163889430847492}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e91aa723ec9fffa4ebf64dd026c150ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerInteraction
