@@ -4,60 +4,60 @@ using UnityEngine;
 
 public class ObjectiveManager : MonoBehaviour
 {
-    [SerializeField] private List<ObjectiveGroup> objectives;
+    [SerializeField] private List<Objective> objectives;
 
-    private Queue<ObjectiveGroup> _objectiveGroupQueue;
-    private ObjectiveGroup _currentObjectiveGroup;
+    private Queue<Objective> _objectiveQueue;
+    private Objective _currentObjective;
     
     public event Action OnObjectiveGroupProgressed;
 
     private void Awake()
     {
-        _objectiveGroupQueue = new Queue<ObjectiveGroup>(objectives);
+        _objectiveQueue = new Queue<Objective>(objectives);
     }
 
     private void OnEnable()
     {
-        _currentObjectiveGroup = _objectiveGroupQueue.Dequeue();
+        _currentObjective = _objectiveQueue.Dequeue();
         
-        foreach (var objective in _currentObjectiveGroup.objectives)
+        foreach (var objective in _currentObjective.interactables)
         {
-            objective.OnCompleted += ProgressObjectiveGroup;
+            objective.OnInteracted += ProgressObjectiveGroup;
         }
     }
 
     private void OnDisable()
     {
-        foreach (var objective in _currentObjectiveGroup.objectives)
+        foreach (var interactable in _currentObjective.interactables)
         {
-            objective.OnCompleted -= ProgressObjectiveGroup;
+            interactable.OnInteracted -= ProgressObjectiveGroup;
         }
     }
 
-    private void ProgressObjectiveGroup(Objective objective)
+    private void ProgressObjectiveGroup()
     {
         OnObjectiveGroupProgressed?.Invoke();
     }
     
     public string GetObjectiveGroupText()
     {
-        return _currentObjectiveGroup.ToString();
+        return _currentObjective.ToString();
     }
 }
 
 [System.Serializable]
-public class ObjectiveGroup
+public class Objective
 {
-    public List<Objective> objectives;
+    public List<Interactable> interactables;
 
     public override string ToString()
     {
         string result = "";
 
-        for (int i = 0; i <= objectives.Count; i++)
+        for (int i = 0; i < interactables.Count; i++)
         {
-            result += objectives[i].IsCompleted ? $"<s>{objectives[i].ToString()}</s>" : objectives[i].ToString();
-            if (i <= objectives.Count - 1) result += Environment.NewLine;
+            result += interactables[i].IsInteracted ? $"<s>{interactables[i].objectiveDecription}</s>" : interactables[i].objectiveDecription;
+            if (i < interactables.Count - 1) result += Environment.NewLine;
         }
         return result;
     }
