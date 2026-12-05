@@ -8,6 +8,7 @@ public class ObjectiveManager : MonoBehaviour
 
     private Queue<Objective> _objectiveQueue;
     private Objective _currentObjective;
+    private int _completed = 0;
     
     public event Action OnObjectiveGroupProgressed;
 
@@ -18,11 +19,20 @@ public class ObjectiveManager : MonoBehaviour
 
     private void OnEnable()
     {
-        _currentObjective = _objectiveQueue.Dequeue();
-        
-        foreach (var objective in _currentObjective.interactables)
+        LoadObjective();
+    }
+
+    private void LoadObjective()
+    {
+        if (_objectiveQueue.Count > 0)
         {
-            objective.OnInteracted += ProgressObjectiveGroup;
+            _currentObjective = _objectiveQueue.Dequeue();
+
+            foreach (var interactable in _currentObjective.interactables)
+            {
+                interactable.OnInteracted += ProgressObjectiveGroup;
+                interactable.IsActive = true;
+            }
         }
     }
 
@@ -34,8 +44,17 @@ public class ObjectiveManager : MonoBehaviour
         }
     }
 
-    private void ProgressObjectiveGroup()
+    private void ProgressObjectiveGroup(Interactable interactable)
     {
+        interactable.OnInteracted -= ProgressObjectiveGroup;
+        
+        _completed++;
+        if (_completed >= objectives.Count)
+        {
+            LoadObjective();
+            _completed = 0;
+        }
+        
         OnObjectiveGroupProgressed?.Invoke();
     }
     
