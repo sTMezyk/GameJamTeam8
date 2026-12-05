@@ -59,6 +59,7 @@ public class FOV : MonoBehaviour
         mesh.vertices = vertices;
         mesh.uv = uv;
         mesh.triangles = triangles;
+        mesh.RecalculateBounds();
     }
     public void SetOrigin(Vector3 origin){
         this.origin = origin;
