@@ -11,10 +11,7 @@ public class FOV : MonoBehaviour
     [SerializeField] private float fov = 90f;
     [SerializeField] private float viewDistance = 50;
     [SerializeField] private int rayCount = 50;
-    [SerializeField] private Enemy enemyToTest;
-    [SerializeField] private Transform player; // : )
-    [SerializeField] private SpriteMask SpriteMask;
-    private Dictionary <Enemy, float> _enemiesInFov =new();
+    [SerializeField] private Transform player;
     private Vector3 origin;
     private float startingAngle;
     private Vector3 _aimDirection;
@@ -77,32 +74,20 @@ public class FOV : MonoBehaviour
 
     public void DetectEnemies()
     {
-      Collider2D[] hits = Physics2D.OverlapCircleAll(origin, viewDistance,enemyMask);
-      foreach (Collider2D hit in hits)
-      {
-          Enemy enemy = hit.GetComponent<Enemy>();
-          if (SeeEnemy(enemy))
-          {
-              _enemiesInFov.TryAdd(enemy, 0f);
-          }
-      }
-      List<Enemy> tempList = new List<Enemy>(_enemiesInFov.Keys);
-      foreach (Enemy enemy in tempList)
-      {
-          if (enemy == null || !SeeEnemy(enemy))
-          {
-              _enemiesInFov.Remove(enemy);
-              continue;
-          }
-          
-              _enemiesInFov[enemy]+= Time.deltaTime;
+        Collider2D[] hits = Physics2D.OverlapCircleAll(origin, viewDistance, enemyMask);
+        foreach (Collider2D hit in hits)
+        {
+            Enemy enemy = hit.GetComponentInParent<Enemy>();
+            if (enemy == null)
+            {
+                continue;
+            }
 
-          if (_enemiesInFov[enemy] >= detectionTime)
-          {
-                enemy.StartChase(player.transform);
-                _enemiesInFov.Remove(enemy); //this is dumb
-          }
-      }
+            if (SeeEnemy(enemy))
+            {
+                enemy.OnSeen(player);
+            }
+        }
     }
     public bool SeeEnemy(Enemy enemy)
     {

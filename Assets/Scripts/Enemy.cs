@@ -1,6 +1,7 @@
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.AI;
+using UnityEngine.InputSystem.Controls;
 
 public class Enemy : MonoBehaviour
 {
@@ -11,7 +12,10 @@ public class Enemy : MonoBehaviour
     [SerializeField] private float goBackSpeed;
     [SerializeField] private bool patrolLoops;
     [SerializeField] private State startingState;
-     private SpriteRenderer _spriteRenderer;
+    [SerializeField] private float activationTime;
+    private SpriteRenderer _spriteRenderer;
+    private float _exposureTime;
+    private bool _wasSeen;
     private Transform _chaseTarget;
     private bool _canStartChase;
     private Vector2 _target;
@@ -20,9 +24,43 @@ public class Enemy : MonoBehaviour
     private State _enemyState;
     private int _currentPatrolPointIndex;
     private float _chaseTimer;
+
+    public void OnSeen(Transform player)
+    {
+        if (_wasSeen)
+            return;
+        _wasSeen = true;
+        _spriteRenderer.enabled = true;
+        if (IsChasing()) return;
+        _exposureTime += Time.deltaTime;
+
+        if (_exposureTime >= activationTime)
+        {
+            StartChase(player);
+            _exposureTime = 0;
+        }
+    }   
+    
+    public bool IsChasing()
+    {
+        return _enemyState.Equals(State.Chase);
+    }
+
+    public void ChangeVisibility()
+    {
+        if (!_wasSeen)
+        {
+            _spriteRenderer.enabled = false;
+            _exposureTime = 0;
+        }
+
+        _wasSeen = false;
+    }
+    
     private void Awake()
     {
         _spriteRenderer = GetComponent<SpriteRenderer>();
+        _spriteRenderer.enabled = false;
         _agent = GetComponent<NavMeshAgent>();
         _agent.updateRotation = false;
         _agent.updateUpAxis = false;    
@@ -30,14 +68,9 @@ public class Enemy : MonoBehaviour
         _target = patrolPoints[_currentPatrolPointIndex];
         _patrolDirection = 1;   
     }
-
-    public void SetVisibility(bool visible)
-    {
-        _spriteRenderer.enabled = visible;
-    }
+ 
     private void Start()
     {
-        SetVisibility(false);
         SetState(startingState);
     }
    
@@ -98,6 +131,7 @@ public class Enemy : MonoBehaviour
         
     void Update()
     {
+        ChangeVisibility();
         switch (_enemyState)
         {
             case State.Patrol:
@@ -110,7 +144,6 @@ public class Enemy : MonoBehaviour
                 CheckIfBack();
                 break;
         }
-        Debug.Log(_enemyState); //toDelete
     }
 
     private void CheckIfBack()
