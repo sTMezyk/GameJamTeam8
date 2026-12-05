@@ -10,7 +10,7 @@ public class Enemy : MonoBehaviour
     [SerializeField] private float goBackSpeed;
     [SerializeField] private bool patrolLoops;
     [SerializeField] private State startingState;
-    [SerializeField] private Transform chaseTarget;
+    private Transform _chaseTarget;
     private Vector2 _target;
     private int _patrolDirection;
     private NavMeshAgent _agent;
@@ -41,7 +41,7 @@ public class Enemy : MonoBehaviour
 
     private void Chase()
     {
-        if (chaseTarget == null)
+        if (_chaseTarget == null)
         {
             SetState(State.GoingBack);
             return;
@@ -52,9 +52,14 @@ public class Enemy : MonoBehaviour
             return;
         }
         _chaseTimer -= Time.deltaTime;
-        _agent.SetDestination(chaseTarget.position);
+        _agent.SetDestination(_chaseTarget.position);
     }
 
+    public void StartChase(Transform target)
+    {
+        SetState(State.Chase);
+        _chaseTarget = target;
+    }
     private void SetState(State state)
     {
         switch (state)
@@ -91,14 +96,12 @@ public class Enemy : MonoBehaviour
                 CheckIfBack();
                 break;
         }
-        Debug.Log(_enemyState);
     }
 
     private void CheckIfBack()
     {
         if (_agent.remainingDistance <= _agent.stoppingDistance)
         {
-            Debug.Log("IsBack as:"+_agent.remainingDistance+"<="+_agent.stoppingDistance);
             SetState(State.Patrol);
         }
     }

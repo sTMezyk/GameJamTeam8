@@ -147,7 +147,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -1.28, y: -0.18, z: 0}
-  m_LocalScale: {x: 11.1, y: 6.44, z: 1}
+  m_LocalScale: {x: 23.68, y: 10.12, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1842916225}
@@ -412,7 +412,7 @@ Transform:
   m_GameObject: {fileID: 1146107980}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -2.4, y: 0, z: 0}
   m_LocalScale: {x: 0.5, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -559,9 +559,11 @@ MonoBehaviour:
   - {x: 4, y: 1}
   - {x: 4.67, y: -2.23}
   patrolSpeed: 2
-  chaseTime: 0
-  chaseSpeed: 0
+  chaseTime: 3
+  chaseSpeed: 3
+  goBackSpeed: 1
   patrolLoops: 1
+  startingState: 2
 --- !u!195 &1146107986
 NavMeshAgent:
   m_ObjectHideFlags: 0
