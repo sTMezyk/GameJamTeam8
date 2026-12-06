@@ -2,7 +2,7 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.AI;
 using UnityEngine.InputSystem.Controls;
-
+using UnityEngine.SceneManagement;
 public class Enemy : MonoBehaviour
 {
     [SerializeField] private  Vector2[] patrolPoints;
@@ -192,7 +192,8 @@ public class Enemy : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Player")&& _enemyState == State.Chase)
         {
-            //gameOver
+            string currentScene = SceneManager.GetActiveScene().name;
+            SceneManager.LoadScene(currentScene);
         }   
     }
 }
