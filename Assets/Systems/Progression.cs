@@ -19,7 +19,7 @@ public static class Progression
     {
         Progress++;
         if(Progress>=3){
-            SceneManager.SceneLoad("Ending");
+            SceneManager.LoadScene("Ending");
         }
         PromptProgressDialog();
     }
