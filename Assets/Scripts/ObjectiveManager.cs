@@ -9,7 +9,8 @@ public class ObjectiveManager : MonoBehaviour
     private Queue<Objective> _objectiveQueue;
     private Objective _currentObjective;
     private int _completed = 0;
-    
+
+    [SerializeField] private int progressRequired = 0;
     public event Action OnObjectiveGroupProgressed;
     public event Action OnObjectivesFinished;
 
@@ -26,15 +27,12 @@ public class ObjectiveManager : MonoBehaviour
 
     private void LoadObjective()
     {
+        if (progressRequired != Progression.Progress) return;
+        
         if (_objectiveQueue.Count > 0 && _currentObjective == null)
         {
             _currentObjective = _objectiveQueue.Dequeue();
         } 
-        else if (_objectiveQueue.Count == 0 && _currentObjective == null)
-        {
-            OnObjectivesFinished?.Invoke();
-            return;
-        }
 
         if (_currentObjective != null)
         {
@@ -64,7 +62,15 @@ public class ObjectiveManager : MonoBehaviour
         if (_completed >= _currentObjective.interactables.Count)
         {
             _currentObjective = null;
-            LoadObjective();
+            if (_objectiveQueue.Count == 0)
+            {
+                OnObjectivesFinished?.Invoke();
+                Progression.IncrementProgress();
+                
+                OnObjectiveGroupProgressed?.Invoke();
+                return;
+            }
+            else LoadObjective();
             _completed = 0;
         }
         
