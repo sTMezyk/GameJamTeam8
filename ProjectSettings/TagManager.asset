@@ -47,11 +47,11 @@ TagManager:
   - name: Overground
     uniqueID: 623195731
     locked: 0
-  - name: Default
-    uniqueID: 0
-    locked: 0
   - name: Collision
     uniqueID: 696707051
+    locked: 0
+  - name: Default
+    uniqueID: 0
     locked: 0
   - name: Foreground
     uniqueID: 2897891395
