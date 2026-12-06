@@ -16,7 +16,8 @@ public class SceneLoader : MonoBehaviour
         if (PlayerPrefs.HasKey("LastSceneIndex"))
         {
             var currentSpawn = PlayerPrefs.GetString("SpawnPoint");
-            _playerPos.position = GameObject.Find(currentSpawn).transform.position;
+            if(GameObject.Find(currentSpawn))
+                _playerPos.position = GameObject.Find(currentSpawn).transform.position;
         }
         
         yield return sceneFade.FadeInCoroutine(fadeDuration);
