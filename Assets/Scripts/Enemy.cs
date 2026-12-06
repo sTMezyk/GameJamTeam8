@@ -193,7 +193,8 @@ public class Enemy : MonoBehaviour
         if (other.gameObject.CompareTag("Player")&& _enemyState == State.Chase)
         {
             string currentScene = SceneManager.GetActiveScene().name;
-            SceneManager.LoadScene(currentScene);
+            SceneManager.LoadScene("Death");
+            //SceneManager.LoadScene(currentScene);
         }   
     }
 }
