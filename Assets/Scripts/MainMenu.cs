@@ -3,7 +3,7 @@ using UnityEngine.SceneManagement;
 public class MainMenu : MonoBehaviour
 {
  public void Play(){
-    SceneManager.LoadScene("House");
+    SceneManager.LoadScene("Notes");
  }
  public void Credits(){
     SceneManager.LoadScene("Credits");
@@ -11,5 +11,8 @@ public class MainMenu : MonoBehaviour
  public void ExitGame(){
     Application.Quit();
     Debug.Log("quituje");
+ }
+ public void GoHome(){
+    SceneManager.LoadScene("House");
  }
 }
