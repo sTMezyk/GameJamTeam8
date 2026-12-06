@@ -28,6 +28,6 @@ public class ObjectiveList : MonoBehaviour
 
     private void DisplayObjectives()
     {
-        objectiveDisplay.text = $"<color=#FFFF00>Objectives</color>{Environment.NewLine}{_objectiveManager.GetObjectiveGroupText()}";
+        objectiveDisplay.text = $"<b><color=#000000>Objectives:</color></b>{Environment.NewLine}{Environment.NewLine}<color=#000000>{_objectiveManager.GetObjectiveGroupText()}</color>";
     }
 }

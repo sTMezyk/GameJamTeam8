@@ -4,19 +4,27 @@ using UnityEngine;
 public static class Progression
 {
     private static int _progress = 0;
-    
     public static int Progress { get; private set; }
+
+    public static bool MonsterHintSeen { get; private set; }
     
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void Initialize()
     {
         Progress = 0;
+        MonsterHintSeen = false;
     }
 
     public static void IncrementProgress()
     {
         Progress++;
         PromptProgressDialog();
+    }
+
+    public static void TriggerMonsterHint()
+    {
+        MonsterHintSeen = true;
+        Thoughts.PromptDialog("Pretend not to notice");
     }
 
     private static void PromptProgressDialog()
