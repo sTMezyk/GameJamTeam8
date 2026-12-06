@@ -12,7 +12,7 @@ TagManager:
   - Water
   - UI
   - Enemy
-  - 
+  - Wall
   - 
   - 
   - 
@@ -38,14 +38,26 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: Underground
+    uniqueID: 2365918175
+    locked: 0
   - name: Ground
     uniqueID: 1459024341
+    locked: 0
+  - name: Overground
+    uniqueID: 623195731
+    locked: 0
+  - name: Collision
+    uniqueID: 696707051
     locked: 0
   - name: Default
     uniqueID: 0
     locked: 0
-  - name: Walls
-    uniqueID: 696707051
+  - name: Foreground
+    uniqueID: 2897891395
+    locked: 0
+  - name: Highground
+    uniqueID: 2751926213
     locked: 0
   m_RenderingLayers:
   - Default

@@ -9,8 +9,10 @@ public class ObjectiveManager : MonoBehaviour
     private Queue<Objective> _objectiveQueue;
     private Objective _currentObjective;
     private int _completed = 0;
-    
+
+    [SerializeField] private int progressRequired = 0;
     public event Action OnObjectiveGroupProgressed;
+    public event Action OnObjectivesFinished;
 
     private void Awake()
     {
@@ -20,14 +22,20 @@ public class ObjectiveManager : MonoBehaviour
     private void OnEnable()
     {
         LoadObjective();
+        OnObjectiveGroupProgressed?.Invoke();
     }
 
     private void LoadObjective()
     {
-        if (_objectiveQueue.Count > 0)
+        if (progressRequired != Progression.Progress) return;
+        
+        if (_objectiveQueue.Count > 0 && _currentObjective == null)
         {
             _currentObjective = _objectiveQueue.Dequeue();
+        } 
 
+        if (_currentObjective != null)
+        {
             foreach (var interactable in _currentObjective.interactables)
             {
                 interactable.OnInteracted += ProgressObjectiveGroup;
@@ -38,6 +46,8 @@ public class ObjectiveManager : MonoBehaviour
 
     private void OnDisable()
     {
+        if (_currentObjective == null) return;
+        
         foreach (var interactable in _currentObjective.interactables)
         {
             interactable.OnInteracted -= ProgressObjectiveGroup;
@@ -49,9 +59,18 @@ public class ObjectiveManager : MonoBehaviour
         interactable.OnInteracted -= ProgressObjectiveGroup;
         
         _completed++;
-        if (_completed >= objectives.Count)
+        if (_completed >= _currentObjective.interactables.Count)
         {
-            LoadObjective();
+            _currentObjective = null;
+            if (_objectiveQueue.Count == 0)
+            {
+                OnObjectivesFinished?.Invoke();
+                Progression.IncrementProgress();
+                
+                OnObjectiveGroupProgressed?.Invoke();
+                return;
+            }
+            else LoadObjective();
             _completed = 0;
         }
         
@@ -60,7 +79,8 @@ public class ObjectiveManager : MonoBehaviour
     
     public string GetObjectiveGroupText()
     {
-        return _currentObjective.ToString();
+        if (_currentObjective == null) return "";
+        else return _currentObjective.ToString();
     }
 }
 

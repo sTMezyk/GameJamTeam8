@@ -67,7 +67,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 15303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: c279f3e185df61a4ba7b7c9ea8c27dd4, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -105,7 +105,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FOV
   layermask:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 160
+  enemyMask:
+    serializedVersion: 2
+    m_Bits: 64
+  detectionTime: 2
   fov: 90
   viewDistance: 5
   rayCount: 50
+  player: {fileID: 0}
