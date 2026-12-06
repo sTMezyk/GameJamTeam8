@@ -40,7 +40,7 @@ public class Interactable : MonoBehaviour
 
     private void Awake()
     {
-        if (!gameObject.GetComponent<Collider2D>().isTrigger) Debug.LogError($"Collider2D na {gameObject.name} musi być isTrigger");
+        //if (!gameObject.GetComponent<Collider2D>().isTrigger) Debug.LogError($"Collider2D na {gameObject.name} musi być isTrigger");
     }
     
     private void ChangeSprite()
