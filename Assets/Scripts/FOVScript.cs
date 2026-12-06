@@ -86,6 +86,10 @@ public class FOV : MonoBehaviour
             if (SeeEnemy(enemy))
             {
                 enemy.OnSeen(player);
+                if (!Progression.MonsterHintSeen)
+                {
+                    Progression.TriggerMonsterHint();
+                }
             }
         }
     }

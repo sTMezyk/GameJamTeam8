@@ -17,6 +17,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Shop.unity
     guid: 33442b7eba1c2d0438bfd02168aa92a2
+  - enabled: 1
+    path: Assets/Scenes/Cemetery.unity
+    guid: 2105536f2b3d142419041256b78ac3d6
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
