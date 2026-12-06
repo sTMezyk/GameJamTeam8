@@ -1734,7 +1734,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneLoader
   sceneName: Road
-  spawnPoint: ShopSpawnPoint
+  spawnPoint: CemeterySpawnPoint
   fadeDuration: 1
   sceneFade: {fileID: 134602056}
 --- !u!61 &435936811
