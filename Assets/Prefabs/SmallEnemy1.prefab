@@ -126,7 +126,7 @@ NavMeshAgent:
   m_GameObject: {fileID: 5944182206618849647}
   m_Enabled: 1
   m_AgentTypeID: 0
-  m_Radius: 0.5
+  m_Radius: 1.04
   m_Speed: 3.5
   m_Acceleration: 8
   avoidancePriority: 50
@@ -135,8 +135,8 @@ NavMeshAgent:
   m_AutoTraverseOffMeshLink: 1
   m_AutoBraking: 1
   m_AutoRepath: 1
-  m_Height: 2
-  m_BaseOffset: 0
+  m_Height: 3.49
+  m_BaseOffset: 1.72
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
 --- !u!114 &2582607520671010788
@@ -196,5 +196,5 @@ CapsuleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Size: {x: 0.35, y: 0.69}
+  m_Size: {x: 1.79, y: 3.48}
   m_Direction: 0

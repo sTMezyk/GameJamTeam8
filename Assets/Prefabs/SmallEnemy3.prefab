@@ -20,7 +20,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2307393789740624878
 Transform:
   m_ObjectHideFlags: 0
@@ -129,7 +129,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 24c6233ed8d8c0c49b0548c8327d6f45, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  patrolPoints: []
+  patrolPoints:
+  - {x: 0, y: 0}
+  - {x: 1.02, y: 0.63}
   patrolSpeed: 2
   chaseTime: 6
   chaseSpeed: 4
@@ -194,5 +196,5 @@ CapsuleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Size: {x: 0.5, y: 1}
+  m_Size: {x: 1.84, y: 1}
   m_Direction: 0
