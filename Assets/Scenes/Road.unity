@@ -2393,10 +2393,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0aca4b53ab6e120418679ed8ff9e0622, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneLoader
-  sceneName: House
+  sceneName: Cemetery
   spawnPoint: SpawnPoint
-  fadeDuration: 0
-  sceneFade: {fileID: 0}
+  fadeDuration: 1
+  sceneFade: {fileID: 2006308687}
 --- !u!61 &827901805
 BoxCollider2D:
   m_ObjectHideFlags: 0
