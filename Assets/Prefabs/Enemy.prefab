@@ -10,11 +10,10 @@ GameObject:
   m_Component:
   - component: {fileID: 1224363092248383114}
   - component: {fileID: 3925328775091642752}
-  - component: {fileID: 4542538004496493386}
   - component: {fileID: 1312530726874845338}
   - component: {fileID: 1873246267727482880}
   - component: {fileID: 1619500127853535580}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Enemy
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29,7 +28,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4788522458285952234}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -2.4, y: 0, z: 0}
   m_LocalScale: {x: 0.5, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
@@ -85,8 +84,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -9095717837082945937, guid: 207ee8102dd4143d288186ef0be518ee, type: 3}
-  m_Color: {r: 0.7924528, g: 0.13082945, b: 0.13082945, a: 1}
+  m_Sprite: {fileID: 6807077693278179690, guid: 9c839ce3034c7f54a8056d3dde019acf, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -95,33 +94,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!50 &4542538004496493386
-Rigidbody2D:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4788522458285952234}
-  m_BodyType: 0
-  m_Simulated: 1
-  m_UseFullKinematicContacts: 0
-  m_UseAutoMass: 0
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_GravityScale: 0
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_Interpolate: 0
-  m_SleepingMode: 1
-  m_CollisionDetection: 0
-  m_Constraints: 0
 --- !u!70 &1312530726874845338
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -157,7 +129,7 @@ CapsuleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Size: {x: 1, y: 2}
+  m_Size: {x: 2.11, y: 4.29}
   m_Direction: 0
 --- !u!114 &1873246267727482880
 MonoBehaviour:
@@ -173,12 +145,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
   patrolPoints:
   - {x: 0, y: 0}
+  - {x: 3, y: -1.36}
   patrolSpeed: 2
-  chaseTime: 3
-  chaseSpeed: 3
-  goBackSpeed: 1
+  chaseTime: 5
+  chaseSpeed: 5
+  goBackSpeed: 3
   patrolLoops: 1
   startingState: 0
+  activationTime: 2
 --- !u!195 &1619500127853535580
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -188,7 +162,7 @@ NavMeshAgent:
   m_GameObject: {fileID: 4788522458285952234}
   m_Enabled: 1
   m_AgentTypeID: 0
-  m_Radius: 0.3
+  m_Radius: 0.53
   m_Speed: 3.5
   m_Acceleration: 5
   avoidancePriority: 50
@@ -197,7 +171,7 @@ NavMeshAgent:
   m_AutoTraverseOffMeshLink: 1
   m_AutoBraking: 0
   m_AutoRepath: 1
-  m_Height: 2
-  m_BaseOffset: 1
+  m_Height: 4.51
+  m_BaseOffset: 2.25
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4

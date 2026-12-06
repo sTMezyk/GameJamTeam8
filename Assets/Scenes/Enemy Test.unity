@@ -2959,6 +2959,26 @@ PrefabInstance:
       propertyPath: patrolPoints.Array.data[1].y
       value: -0.45
       objectReference: {fileID: 0}
+    - target: {fileID: 3925328775091642752, guid: aadd2faafcd9613428c50c14d9709930, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 6807077693278179690, guid: 9c839ce3034c7f54a8056d3dde019acf, type: 3}
+    - target: {fileID: 3925328775091642752, guid: aadd2faafcd9613428c50c14d9709930, type: 3}
+      propertyPath: m_Color.a
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3925328775091642752, guid: aadd2faafcd9613428c50c14d9709930, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3925328775091642752, guid: aadd2faafcd9613428c50c14d9709930, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3925328775091642752, guid: aadd2faafcd9613428c50c14d9709930, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4542538004496493386, guid: aadd2faafcd9613428c50c14d9709930, type: 3}
       propertyPath: m_BodyType
       value: 1
