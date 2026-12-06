@@ -54,7 +54,11 @@ public class Interactable : MonoBehaviour
 
     public void Interact()
     {
-        if (!IsActive || IsInteracted) return;
+        if (!IsActive || IsInteracted)
+        {
+            Thoughts.PromptDialog("I need to do something else");
+            return;
+        }
         IsInteracted = true;
         ChangeSprite();
     }
