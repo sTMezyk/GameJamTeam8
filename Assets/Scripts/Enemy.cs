@@ -53,7 +53,6 @@ public class Enemy : MonoBehaviour
             _spriteRenderer.enabled = false;
             _exposureTime = 0;
         }
-
         _wasSeen = false;
     }
     
@@ -121,7 +120,7 @@ public class Enemy : MonoBehaviour
                 _enemyState = State.Chase;
                 break;
             case State.GoingBack:
-                _canStartChase = false;
+                _canStartChase = true;
                 _agent.speed = goBackSpeed;
                 _agent.SetDestination(patrolPoints[_currentPatrolPointIndex]);
                 _enemyState = State.GoingBack;
@@ -191,7 +190,7 @@ public class Enemy : MonoBehaviour
 
     void OnCollisionEnter2D(Collision2D other)
     {
-        if (other.gameObject.CompareTag("Player"))
+        if (other.gameObject.CompareTag("Player")&& _enemyState == State.Chase)
         {
             //gameOver
         }   
