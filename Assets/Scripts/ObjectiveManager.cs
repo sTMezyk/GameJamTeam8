@@ -95,7 +95,7 @@ public class Objective
 
         for (int i = 0; i < interactables.Count; i++)
         {
-            result += interactables[i].IsInteracted ? $"<s>{interactables[i].objectiveDecription}</s>" : interactables[i].objectiveDecription;
+            result += interactables[i].IsInteracted ? $"<s>*{interactables[i].objectiveDecription}</s>" : $"*{interactables[i].objectiveDecription}";
             if (i < interactables.Count - 1) result += Environment.NewLine;
         }
         return result;

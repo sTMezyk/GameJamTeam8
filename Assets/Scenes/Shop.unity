@@ -1016,7 +1016,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8019434478326906894, guid: 023dfc3f8c720f24b8a54d7245c3bbac, type: 3}
       propertyPath: m_fontColor32.rgba
-      value: 4294967295
+      value: 3372220415
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1612,7 +1612,7 @@ TilemapRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1459024341
-  m_SortingLayer: -2
+  m_SortingLayer: -3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
@@ -5733,11 +5733,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3753522405691635717, guid: c792d78c51f76b34b9f202a7d87b1c1c, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.5
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3753522405691635717, guid: c792d78c51f76b34b9f202a7d87b1c1c, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.5
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3753522405691635717, guid: c792d78c51f76b34b9f202a7d87b1c1c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6065,7 +6065,7 @@ TilemapRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1459024341
-  m_SortingLayer: -2
+  m_SortingLayer: -3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
@@ -7399,11 +7399,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1224363092248383114, guid: aadd2faafcd9613428c50c14d9709930, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.5
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1224363092248383114, guid: aadd2faafcd9613428c50c14d9709930, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.5
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1224363092248383114, guid: aadd2faafcd9613428c50c14d9709930, type: 3}
       propertyPath: m_LocalPosition.x
@@ -8521,7 +8521,7 @@ TilemapRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 696707051
-  m_SortingLayer: 1
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
