@@ -15,6 +15,11 @@ EditorBuildSettings:
     path: Assets/Scenes/Road.unity
     guid: 7176554411863b84ca87564c19ae8568
   - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: b011d84277bf4bb48949ceeeeb54711c
+  - enabled: 1
+    path: Assets/Scenes/Credits.unity
+    guid: a2b78b3aa88daf34387b21e853d10e1f
     path: Assets/Scenes/Shop.unity
     guid: 33442b7eba1c2d0438bfd02168aa92a2
   - enabled: 1
