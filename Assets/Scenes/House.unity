@@ -785,27 +785,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2582607520671010788, guid: b755f6c9492655a4aa42f4ae02a0d28f, type: 3}
       propertyPath: patrolPoints.Array.data[0].x
-      value: 14.1
+      value: 12.5
       objectReference: {fileID: 0}
     - target: {fileID: 2582607520671010788, guid: b755f6c9492655a4aa42f4ae02a0d28f, type: 3}
       propertyPath: patrolPoints.Array.data[0].y
-      value: -2.52
+      value: -4.6
       objectReference: {fileID: 0}
     - target: {fileID: 2582607520671010788, guid: b755f6c9492655a4aa42f4ae02a0d28f, type: 3}
       propertyPath: patrolPoints.Array.data[1].x
-      value: 8.37
+      value: 7.56
       objectReference: {fileID: 0}
     - target: {fileID: 2582607520671010788, guid: b755f6c9492655a4aa42f4ae02a0d28f, type: 3}
       propertyPath: patrolPoints.Array.data[1].y
-      value: -7.89
+      value: -7.85
       objectReference: {fileID: 0}
     - target: {fileID: 2582607520671010788, guid: b755f6c9492655a4aa42f4ae02a0d28f, type: 3}
       propertyPath: patrolPoints.Array.data[2].x
-      value: 11.3
+      value: 11.6
       objectReference: {fileID: 0}
     - target: {fileID: 2582607520671010788, guid: b755f6c9492655a4aa42f4ae02a0d28f, type: 3}
       propertyPath: patrolPoints.Array.data[2].y
-      value: -10.82
+      value: -10.62
       objectReference: {fileID: 0}
     - target: {fileID: 2582607520671010788, guid: b755f6c9492655a4aa42f4ae02a0d28f, type: 3}
       propertyPath: patrolPoints.Array.data[3].x

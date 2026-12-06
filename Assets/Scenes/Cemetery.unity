@@ -198,6 +198,115 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &69868515
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1417505288262482319, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: patrolLoops
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417505288262482319, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: patrolPoints.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417505288262482319, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: patrolPoints.Array.data[0].x
+      value: -10.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417505288262482319, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: patrolPoints.Array.data[0].y
+      value: 1.88
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417505288262482319, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: patrolPoints.Array.data[1].x
+      value: -10.18
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417505288262482319, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: patrolPoints.Array.data[1].y
+      value: 7.38
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417505288262482319, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: patrolPoints.Array.data[2].x
+      value: -4.98
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417505288262482319, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: patrolPoints.Array.data[2].y
+      value: 7.38
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417505288262482319, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: patrolPoints.Array.data[3].x
+      value: -5.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417505288262482319, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: patrolPoints.Array.data[3].y
+      value: 2.12
+      objectReference: {fileID: 0}
+    - target: {fileID: 3343939016460851244, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: m_Name
+      value: Enemy3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3343939016460851244, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3412109565660771013, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3412109565660771013, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3412109565660771013, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -10.29
+      objectReference: {fileID: 0}
+    - target: {fileID: 3412109565660771013, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.44
+      objectReference: {fileID: 0}
+    - target: {fileID: 3412109565660771013, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3412109565660771013, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3412109565660771013, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3412109565660771013, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3412109565660771013, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3412109565660771013, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3412109565660771013, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3412109565660771013, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 556cd0bf69c55be44b024504c27fc3cd, type: 3}
 --- !u!1 &123806115
 GameObject:
   m_ObjectHideFlags: 0
@@ -404,6 +513,7 @@ GameObject:
   - component: {fileID: 164463023}
   - component: {fileID: 164463022}
   - component: {fileID: 164463024}
+  - component: {fileID: 164463025}
   m_Layer: 7
   m_Name: drzewo_cmentarz_0
   m_TagString: Untagged
@@ -457,7 +567,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1397075901
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7040249436633906465, guid: 604f404d26c27a84d9dfc6374a40d2ec, type: 3}
@@ -531,6 +641,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.9166666, y: 5.0416665}
   m_EdgeRadius: 0
+--- !u!114 &164463025
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 164463021}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9809bf1345abc5648af68b3a82653f08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifier
+  m_OverrideArea: 1
+  m_Area: 1
+  m_IgnoreFromBuild: 0
+  m_AffectedAgents: ffffffff
 --- !u!1 &184590632
 GameObject:
   m_ObjectHideFlags: 0
@@ -542,6 +668,7 @@ GameObject:
   - component: {fileID: 184590634}
   - component: {fileID: 184590633}
   - component: {fileID: 184590635}
+  - component: {fileID: 184590636}
   m_Layer: 7
   m_Name: drzewo_cmentarz_0 (1)
   m_TagString: Untagged
@@ -595,7 +722,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1397075901
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7040249436633906465, guid: 604f404d26c27a84d9dfc6374a40d2ec, type: 3}
@@ -669,6 +796,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.9166666, y: 5.0416665}
   m_EdgeRadius: 0
+--- !u!114 &184590636
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 184590632}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9809bf1345abc5648af68b3a82653f08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifier
+  m_OverrideArea: 1
+  m_Area: 1
+  m_IgnoreFromBuild: 0
+  m_AffectedAgents: ffffffff
 --- !u!1001 &200576306
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -805,7 +948,7 @@ TilemapRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1397075901
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
@@ -1218,6 +1361,7 @@ GameObject:
   - component: {fileID: 254223767}
   - component: {fileID: 254223766}
   - component: {fileID: 254223768}
+  - component: {fileID: 254223769}
   m_Layer: 7
   m_Name: latarnia_cmentarz_0 (3)
   m_TagString: Untagged
@@ -1271,7 +1415,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1397075901
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 9081797361100476527, guid: b7f8f69cdc7be274285f33834f0b5432, type: 3}
@@ -1345,6 +1489,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 5.5416665}
   m_EdgeRadius: 0
+--- !u!114 &254223769
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 254223765}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9809bf1345abc5648af68b3a82653f08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifier
+  m_OverrideArea: 1
+  m_Area: 1
+  m_IgnoreFromBuild: 0
+  m_AffectedAgents: ffffffff
 --- !u!1 &304253384
 GameObject:
   m_ObjectHideFlags: 0
@@ -1356,6 +1516,7 @@ GameObject:
   - component: {fileID: 304253386}
   - component: {fileID: 304253385}
   - component: {fileID: 304253387}
+  - component: {fileID: 304253388}
   m_Layer: 7
   m_Name: drzewo_cmentarz_0 (2)
   m_TagString: Untagged
@@ -1409,7 +1570,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1397075901
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7040249436633906465, guid: 604f404d26c27a84d9dfc6374a40d2ec, type: 3}
@@ -1483,6 +1644,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.9166666, y: 5.0416665}
   m_EdgeRadius: 0
+--- !u!114 &304253388
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 304253384}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9809bf1345abc5648af68b3a82653f08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifier
+  m_OverrideArea: 1
+  m_Area: 1
+  m_IgnoreFromBuild: 0
+  m_AffectedAgents: ffffffff
 --- !u!1 &392386086
 GameObject:
   m_ObjectHideFlags: 0
@@ -1494,6 +1671,7 @@ GameObject:
   - component: {fileID: 392386087}
   - component: {fileID: 392386088}
   - component: {fileID: 392386089}
+  - component: {fileID: 392386090}
   m_Layer: 7
   m_Name: tombstone_3_0
   m_TagString: Untagged
@@ -1562,7 +1740,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1397075901
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4986212074876971094, guid: 125ee9d9a8ebaa048a7f57671a32e536, type: 3}
@@ -1621,6 +1799,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.3333334, y: 1.1020372}
   m_EdgeRadius: 0
+--- !u!114 &392386090
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 392386086}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9809bf1345abc5648af68b3a82653f08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifier
+  m_OverrideArea: 1
+  m_Area: 1
+  m_IgnoreFromBuild: 0
+  m_AffectedAgents: ffffffff
 --- !u!1 &430758391
 GameObject:
   m_ObjectHideFlags: 0
@@ -1632,6 +1826,7 @@ GameObject:
   - component: {fileID: 430758392}
   - component: {fileID: 430758393}
   - component: {fileID: 430758394}
+  - component: {fileID: 430758395}
   m_Layer: 7
   m_Name: tombstone_5_0 (1)
   m_TagString: Untagged
@@ -1700,7 +1895,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1397075901
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2892521227313850553, guid: bf9a5073fd32a0b469ce61a232feeb3d, type: 3}
@@ -1759,6 +1954,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 0.8680043}
   m_EdgeRadius: 0
+--- !u!114 &430758395
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 430758391}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9809bf1345abc5648af68b3a82653f08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifier
+  m_OverrideArea: 1
+  m_Area: 1
+  m_IgnoreFromBuild: 0
+  m_AffectedAgents: ffffffff
 --- !u!1 &435936809
 GameObject:
   m_ObjectHideFlags: 0
@@ -2401,6 +2612,7 @@ GameObject:
   - component: {fileID: 868792824}
   - component: {fileID: 868792823}
   - component: {fileID: 868792825}
+  - component: {fileID: 868792826}
   m_Layer: 7
   m_Name: latarnia_cmentarz_0 (2)
   m_TagString: Untagged
@@ -2454,7 +2666,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1397075901
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 9081797361100476527, guid: b7f8f69cdc7be274285f33834f0b5432, type: 3}
@@ -2528,6 +2740,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 5.5416665}
   m_EdgeRadius: 0
+--- !u!114 &868792826
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 868792822}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9809bf1345abc5648af68b3a82653f08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifier
+  m_OverrideArea: 1
+  m_Area: 1
+  m_IgnoreFromBuild: 0
+  m_AffectedAgents: ffffffff
 --- !u!1 &887166553
 GameObject:
   m_ObjectHideFlags: 0
@@ -2539,6 +2767,7 @@ GameObject:
   - component: {fileID: 887166555}
   - component: {fileID: 887166554}
   - component: {fileID: 887166556}
+  - component: {fileID: 887166557}
   m_Layer: 7
   m_Name: latarnia_cmentarz_0 (1)
   m_TagString: Untagged
@@ -2592,7 +2821,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1397075901
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 9081797361100476527, guid: b7f8f69cdc7be274285f33834f0b5432, type: 3}
@@ -2666,6 +2895,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 5.5416665}
   m_EdgeRadius: 0
+--- !u!114 &887166557
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 887166553}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9809bf1345abc5648af68b3a82653f08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifier
+  m_OverrideArea: 1
+  m_Area: 1
+  m_IgnoreFromBuild: 0
+  m_AffectedAgents: ffffffff
 --- !u!1 &913924268
 GameObject:
   m_ObjectHideFlags: 0
@@ -2677,6 +2922,7 @@ GameObject:
   - component: {fileID: 913924269}
   - component: {fileID: 913924270}
   - component: {fileID: 913924271}
+  - component: {fileID: 913924272}
   m_Layer: 7
   m_Name: tombstone_5_0
   m_TagString: Untagged
@@ -2745,7 +2991,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1397075901
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2892521227313850553, guid: bf9a5073fd32a0b469ce61a232feeb3d, type: 3}
@@ -2804,6 +3050,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 0.7414799}
   m_EdgeRadius: 0
+--- !u!114 &913924272
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 913924268}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9809bf1345abc5648af68b3a82653f08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifier
+  m_OverrideArea: 1
+  m_Area: 1
+  m_IgnoreFromBuild: 0
+  m_AffectedAgents: ffffffff
 --- !u!1 &992399907
 GameObject:
   m_ObjectHideFlags: 0
@@ -2883,7 +3145,7 @@ TilemapRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1929049121
-  m_SortingLayer: -3
+  m_SortingLayer: -4
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
@@ -3666,6 +3928,7 @@ GameObject:
   - component: {fileID: 1028609864}
   - component: {fileID: 1028609863}
   - component: {fileID: 1028609865}
+  - component: {fileID: 1028609866}
   m_Layer: 7
   m_Name: latarnia_cmentarz_0
   m_TagString: Untagged
@@ -3719,7 +3982,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1397075901
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 9081797361100476527, guid: b7f8f69cdc7be274285f33834f0b5432, type: 3}
@@ -3793,6 +4056,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 5.5416665}
   m_EdgeRadius: 0
+--- !u!114 &1028609866
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1028609862}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9809bf1345abc5648af68b3a82653f08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifier
+  m_OverrideArea: 1
+  m_Area: 1
+  m_IgnoreFromBuild: 0
+  m_AffectedAgents: ffffffff
 --- !u!1001 &1067590304
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3859,6 +4138,115 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5624067572838288895, guid: 05064ab875fba0f4ea6ab2ea6088bbbd, type: 3}
   m_PrefabInstance: {fileID: 1067590304}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1084271864
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 455626688941806396, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: activationTime
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 455626688941806396, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: patrolPoints.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 455626688941806396, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: patrolPoints.Array.data[0].x
+      value: -13.34
+      objectReference: {fileID: 0}
+    - target: {fileID: 455626688941806396, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: patrolPoints.Array.data[0].y
+      value: 10.06
+      objectReference: {fileID: 0}
+    - target: {fileID: 455626688941806396, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: patrolPoints.Array.data[1].x
+      value: -14.21
+      objectReference: {fileID: 0}
+    - target: {fileID: 455626688941806396, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: patrolPoints.Array.data[1].y
+      value: 5.52
+      objectReference: {fileID: 0}
+    - target: {fileID: 455626688941806396, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: patrolPoints.Array.data[2].x
+      value: -14.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 455626688941806396, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: patrolPoints.Array.data[2].y
+      value: 2.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 455626688941806396, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: patrolPoints.Array.data[3].x
+      value: -17.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 455626688941806396, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: patrolPoints.Array.data[3].y
+      value: 2.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 1616490338974628014, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1616490338974628014, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1616490338974628014, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -13.07
+      objectReference: {fileID: 0}
+    - target: {fileID: 1616490338974628014, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 10.34
+      objectReference: {fileID: 0}
+    - target: {fileID: 1616490338974628014, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1616490338974628014, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1616490338974628014, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1616490338974628014, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1616490338974628014, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1616490338974628014, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1616490338974628014, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1616490338974628014, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7292104475114585497, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: m_Name
+      value: Enemy2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7292104475114585497, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f51496288c496564b82b2031fc8e87b2, type: 3}
 --- !u!1 &1108552073
 GameObject:
   m_ObjectHideFlags: 0
@@ -4020,6 +4408,7 @@ GameObject:
   - component: {fileID: 1382115824}
   - component: {fileID: 1382115825}
   - component: {fileID: 1382115826}
+  - component: {fileID: 1382115827}
   m_Layer: 7
   m_Name: tombtone_1_0
   m_TagString: Untagged
@@ -4088,7 +4477,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1397075901
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7900371685949004877, guid: 9e06ae48b670f33428750304de04046e, type: 3}
@@ -4147,6 +4536,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.6666666, y: 1.1316988}
   m_EdgeRadius: 0
+--- !u!114 &1382115827
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1382115823}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9809bf1345abc5648af68b3a82653f08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifier
+  m_OverrideArea: 1
+  m_Area: 1
+  m_IgnoreFromBuild: 0
+  m_AffectedAgents: ffffffff
 --- !u!1 &1407402236
 GameObject:
   m_ObjectHideFlags: 0
@@ -4226,7 +4631,7 @@ TilemapRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 623195731
-  m_SortingLayer: -1
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
@@ -5201,7 +5606,7 @@ TilemapRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 696707051
-  m_SortingLayer: 1
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
@@ -6634,6 +7039,7 @@ GameObject:
   - component: {fileID: 1737771640}
   - component: {fileID: 1737771641}
   - component: {fileID: 1737771642}
+  - component: {fileID: 1737771643}
   m_Layer: 7
   m_Name: tombstone_2_0
   m_TagString: Untagged
@@ -6702,7 +7108,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1397075901
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2114252564023372815, guid: 2fbf78bed2bce6f40a7d5f17b989e39b, type: 3}
@@ -6761,6 +7167,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.1666666, y: 0.6277871}
   m_EdgeRadius: 0
+--- !u!114 &1737771643
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1737771639}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9809bf1345abc5648af68b3a82653f08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifier
+  m_OverrideArea: 1
+  m_Area: 1
+  m_IgnoreFromBuild: 0
+  m_AffectedAgents: ffffffff
 --- !u!1 &1753171548
 GameObject:
   m_ObjectHideFlags: 0
@@ -6772,6 +7194,7 @@ GameObject:
   - component: {fileID: 1753171549}
   - component: {fileID: 1753171550}
   - component: {fileID: 1753171551}
+  - component: {fileID: 1753171552}
   m_Layer: 7
   m_Name: tombstone_2_0 (1)
   m_TagString: Untagged
@@ -6840,7 +7263,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1397075901
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2114252564023372815, guid: 2fbf78bed2bce6f40a7d5f17b989e39b, type: 3}
@@ -6899,6 +7322,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.1666666, y: 0.7347803}
   m_EdgeRadius: 0
+--- !u!114 &1753171552
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1753171548}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9809bf1345abc5648af68b3a82653f08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifier
+  m_OverrideArea: 1
+  m_Area: 1
+  m_IgnoreFromBuild: 0
+  m_AffectedAgents: ffffffff
 --- !u!1 &1780081267
 GameObject:
   m_ObjectHideFlags: 0
@@ -6910,6 +7349,7 @@ GameObject:
   - component: {fileID: 1780081268}
   - component: {fileID: 1780081269}
   - component: {fileID: 1780081270}
+  - component: {fileID: 1780081271}
   m_Layer: 7
   m_Name: tombstone_3_0 (1)
   m_TagString: Untagged
@@ -6978,7 +7418,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1397075901
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4986212074876971094, guid: 125ee9d9a8ebaa048a7f57671a32e536, type: 3}
@@ -7037,6 +7477,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.3333334, y: 0.9415462}
   m_EdgeRadius: 0
+--- !u!114 &1780081271
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1780081267}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9809bf1345abc5648af68b3a82653f08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifier
+  m_OverrideArea: 1
+  m_Area: 1
+  m_IgnoreFromBuild: 0
+  m_AffectedAgents: ffffffff
 --- !u!1 &1821025353
 GameObject:
   m_ObjectHideFlags: 0
@@ -7081,6 +7537,7 @@ GameObject:
   - component: {fileID: 1851258033}
   - component: {fileID: 1851258034}
   - component: {fileID: 1851258035}
+  - component: {fileID: 1851258036}
   m_Layer: 7
   m_Name: MomGrave
   m_TagString: Untagged
@@ -7134,7 +7591,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1397075901
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8730826753049594894, guid: 76fe97ad5daa48b4bbae8b5defb0bcf2, type: 3}
@@ -7258,6 +7715,22 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: -1}
   m_Radius: 1.125
+--- !u!114 &1851258036
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1851258030}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9809bf1345abc5648af68b3a82653f08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifier
+  m_OverrideArea: 1
+  m_Area: 1
+  m_IgnoreFromBuild: 0
+  m_AffectedAgents: ffffffff
 --- !u!1 &1862283660
 GameObject:
   m_ObjectHideFlags: 0
@@ -7316,6 +7789,7 @@ GameObject:
   - component: {fileID: 1863209652}
   - component: {fileID: 1863209653}
   - component: {fileID: 1863209654}
+  - component: {fileID: 1863209655}
   m_Layer: 7
   m_Name: tombstone_4_0
   m_TagString: Untagged
@@ -7384,7 +7858,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1397075901
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3382038206052786105, guid: 70c0cf06080b37747ae0b7d8e38a70fa, type: 3}
@@ -7443,6 +7917,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.7916667, y: 0.6744106}
   m_EdgeRadius: 0
+--- !u!114 &1863209655
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1863209651}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9809bf1345abc5648af68b3a82653f08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifier
+  m_OverrideArea: 1
+  m_Area: 1
+  m_IgnoreFromBuild: 0
+  m_AffectedAgents: ffffffff
 --- !u!1 &1864063872
 GameObject:
   m_ObjectHideFlags: 0
@@ -7523,7 +8013,7 @@ TilemapRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1459024341
-  m_SortingLayer: -2
+  m_SortingLayer: -3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
@@ -12390,7 +12880,7 @@ TilemapRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1543041083
-  m_SortingLayer: 3
+  m_SortingLayer: 2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
@@ -12515,6 +13005,7 @@ GameObject:
   - component: {fileID: 2009990944}
   - component: {fileID: 2009990945}
   - component: {fileID: 2009990946}
+  - component: {fileID: 2009990947}
   m_Layer: 7
   m_Name: tombtone_1_0 (1)
   m_TagString: Untagged
@@ -12583,7 +13074,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1397075901
-  m_SortingLayer: 2
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7900371685949004877, guid: 9e06ae48b670f33428750304de04046e, type: 3}
@@ -12642,6 +13133,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.6666666, y: 0.9712088}
   m_EdgeRadius: 0
+--- !u!114 &2009990947
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2009990943}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9809bf1345abc5648af68b3a82653f08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifier
+  m_OverrideArea: 1
+  m_Area: 1
+  m_IgnoreFromBuild: 0
+  m_AffectedAgents: ffffffff
 --- !u!1 &2103781145
 GameObject:
   m_ObjectHideFlags: 0
@@ -12692,3 +13199,5 @@ SceneRoots:
   - {fileID: 200576306}
   - {fileID: 1851258032}
   - {fileID: 1206998877}
+  - {fileID: 69868515}
+  - {fileID: 1084271864}
