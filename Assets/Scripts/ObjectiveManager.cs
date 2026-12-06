@@ -11,6 +11,7 @@ public class ObjectiveManager : MonoBehaviour
     private int _completed = 0;
     
     public event Action OnObjectiveGroupProgressed;
+    public event Action OnObjectivesFinished;
 
     private void Awake()
     {
@@ -20,14 +21,23 @@ public class ObjectiveManager : MonoBehaviour
     private void OnEnable()
     {
         LoadObjective();
+        OnObjectiveGroupProgressed?.Invoke();
     }
 
     private void LoadObjective()
     {
-        if (_objectiveQueue.Count > 0)
+        if (_objectiveQueue.Count > 0 && _currentObjective == null)
         {
             _currentObjective = _objectiveQueue.Dequeue();
+        } 
+        else if (_objectiveQueue.Count == 0 && _currentObjective == null)
+        {
+            OnObjectivesFinished?.Invoke();
+            return;
+        }
 
+        if (_currentObjective != null)
+        {
             foreach (var interactable in _currentObjective.interactables)
             {
                 interactable.OnInteracted += ProgressObjectiveGroup;
@@ -38,6 +48,8 @@ public class ObjectiveManager : MonoBehaviour
 
     private void OnDisable()
     {
+        if (_currentObjective == null) return;
+        
         foreach (var interactable in _currentObjective.interactables)
         {
             interactable.OnInteracted -= ProgressObjectiveGroup;
@@ -49,8 +61,9 @@ public class ObjectiveManager : MonoBehaviour
         interactable.OnInteracted -= ProgressObjectiveGroup;
         
         _completed++;
-        if (_completed >= objectives.Count)
+        if (_completed >= _currentObjective.interactables.Count)
         {
+            _currentObjective = null;
             LoadObjective();
             _completed = 0;
         }
@@ -60,7 +73,8 @@ public class ObjectiveManager : MonoBehaviour
     
     public string GetObjectiveGroupText()
     {
-        return _currentObjective.ToString();
+        if (_currentObjective == null) return "";
+        else return _currentObjective.ToString();
     }
 }
 
