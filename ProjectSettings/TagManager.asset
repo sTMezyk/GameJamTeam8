@@ -41,11 +41,20 @@ TagManager:
   - name: Ground
     uniqueID: 1459024341
     locked: 0
+  - name: Overground
+    uniqueID: 623195731
+    locked: 0
   - name: Default
     uniqueID: 0
     locked: 0
-  - name: Walls
+  - name: Collision
     uniqueID: 696707051
+    locked: 0
+  - name: Foreground
+    uniqueID: 2897891395
+    locked: 0
+  - name: Highground
+    uniqueID: 2751926213
     locked: 0
   m_RenderingLayers:
   - Default
