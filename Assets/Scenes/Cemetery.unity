@@ -404,7 +404,7 @@ GameObject:
   - component: {fileID: 164463023}
   - component: {fileID: 164463022}
   - component: {fileID: 164463024}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: drzewo_cmentarz_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -542,7 +542,7 @@ GameObject:
   - component: {fileID: 184590634}
   - component: {fileID: 184590633}
   - component: {fileID: 184590635}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: drzewo_cmentarz_0 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -669,6 +669,63 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.9166666, y: 5.0416665}
   m_EdgeRadius: 0
+--- !u!1001 &200576306
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 775488717416510195, guid: c11c3c51ed90b364eb04d04be39aab72, type: 3}
+      propertyPath: m_Name
+      value: FadeThingy
+      objectReference: {fileID: 0}
+    - target: {fileID: 2924007702997802366, guid: c11c3c51ed90b364eb04d04be39aab72, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -8.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2924007702997802366, guid: c11c3c51ed90b364eb04d04be39aab72, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2924007702997802366, guid: c11c3c51ed90b364eb04d04be39aab72, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2924007702997802366, guid: c11c3c51ed90b364eb04d04be39aab72, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2924007702997802366, guid: c11c3c51ed90b364eb04d04be39aab72, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2924007702997802366, guid: c11c3c51ed90b364eb04d04be39aab72, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2924007702997802366, guid: c11c3c51ed90b364eb04d04be39aab72, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2924007702997802366, guid: c11c3c51ed90b364eb04d04be39aab72, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2924007702997802366, guid: c11c3c51ed90b364eb04d04be39aab72, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2924007702997802366, guid: c11c3c51ed90b364eb04d04be39aab72, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c11c3c51ed90b364eb04d04be39aab72, type: 3}
 --- !u!1 &219032237
 GameObject:
   m_ObjectHideFlags: 0
@@ -1161,7 +1218,7 @@ GameObject:
   - component: {fileID: 254223767}
   - component: {fileID: 254223766}
   - component: {fileID: 254223768}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: latarnia_cmentarz_0 (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1299,7 +1356,7 @@ GameObject:
   - component: {fileID: 304253386}
   - component: {fileID: 304253385}
   - component: {fileID: 304253387}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: drzewo_cmentarz_0 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1437,7 +1494,7 @@ GameObject:
   - component: {fileID: 392386087}
   - component: {fileID: 392386088}
   - component: {fileID: 392386089}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: tombstone_3_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1575,7 +1632,7 @@ GameObject:
   - component: {fileID: 430758392}
   - component: {fileID: 430758393}
   - component: {fileID: 430758394}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: tombstone_5_0 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1857,6 +1914,78 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &445991970
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1291899788332744790, guid: ea4afad77baeb534db51a86f13a5a6a9, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1067590305}
+    - target: {fileID: 8655181463869555554, guid: ea4afad77baeb534db51a86f13a5a6a9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8655181463869555554, guid: ea4afad77baeb534db51a86f13a5a6a9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8655181463869555554, guid: ea4afad77baeb534db51a86f13a5a6a9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8655181463869555554, guid: ea4afad77baeb534db51a86f13a5a6a9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8655181463869555554, guid: ea4afad77baeb534db51a86f13a5a6a9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8655181463869555554, guid: ea4afad77baeb534db51a86f13a5a6a9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8655181463869555554, guid: ea4afad77baeb534db51a86f13a5a6a9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8655181463869555554, guid: ea4afad77baeb534db51a86f13a5a6a9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8655181463869555554, guid: ea4afad77baeb534db51a86f13a5a6a9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8655181463869555554, guid: ea4afad77baeb534db51a86f13a5a6a9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8803705413417564303, guid: ea4afad77baeb534db51a86f13a5a6a9, type: 3}
+      propertyPath: m_Name
+      value: FOV
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ea4afad77baeb534db51a86f13a5a6a9, type: 3}
+--- !u!114 &445991971 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1291899788332744790, guid: ea4afad77baeb534db51a86f13a5a6a9, type: 3}
+  m_PrefabInstance: {fileID: 445991970}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9aa791bb6e6c8af428bef7e3c124cbe4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FOV
 --- !u!1 &726082919
 GameObject:
   m_ObjectHideFlags: 0
@@ -2077,6 +2206,67 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &859542289
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 397110077200033124, guid: d3640c7b06753e94b9170fea638aa86d, type: 3}
+      propertyPath: m_Name
+      value: NavMesh
+      objectReference: {fileID: 0}
+    - target: {fileID: 4817184502244592050, guid: d3640c7b06753e94b9170fea638aa86d, type: 3}
+      propertyPath: m_NavMeshData
+      value: 
+      objectReference: {fileID: 23800000, guid: a3f26d9e039ac80448423e3ffa9e6a01, type: 2}
+    - target: {fileID: 6960946213458269875, guid: d3640c7b06753e94b9170fea638aa86d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -37.06534
+      objectReference: {fileID: 0}
+    - target: {fileID: 6960946213458269875, guid: d3640c7b06753e94b9170fea638aa86d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 12.30013
+      objectReference: {fileID: 0}
+    - target: {fileID: 6960946213458269875, guid: d3640c7b06753e94b9170fea638aa86d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6960946213458269875, guid: d3640c7b06753e94b9170fea638aa86d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 6960946213458269875, guid: d3640c7b06753e94b9170fea638aa86d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 6960946213458269875, guid: d3640c7b06753e94b9170fea638aa86d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6960946213458269875, guid: d3640c7b06753e94b9170fea638aa86d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6960946213458269875, guid: d3640c7b06753e94b9170fea638aa86d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6960946213458269875, guid: d3640c7b06753e94b9170fea638aa86d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6960946213458269875, guid: d3640c7b06753e94b9170fea638aa86d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d3640c7b06753e94b9170fea638aa86d, type: 3}
 --- !u!1 &868792822
 GameObject:
   m_ObjectHideFlags: 0
@@ -2088,7 +2278,7 @@ GameObject:
   - component: {fileID: 868792824}
   - component: {fileID: 868792823}
   - component: {fileID: 868792825}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: latarnia_cmentarz_0 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2226,7 +2416,7 @@ GameObject:
   - component: {fileID: 887166555}
   - component: {fileID: 887166554}
   - component: {fileID: 887166556}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: latarnia_cmentarz_0 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2364,7 +2554,7 @@ GameObject:
   - component: {fileID: 913924269}
   - component: {fileID: 913924270}
   - component: {fileID: 913924271}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: tombstone_5_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3353,7 +3543,7 @@ GameObject:
   - component: {fileID: 1028609864}
   - component: {fileID: 1028609863}
   - component: {fileID: 1028609865}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: latarnia_cmentarz_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3532,6 +3722,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 8655694098121069977, guid: 05064ab875fba0f4ea6ab2ea6088bbbd, type: 3}
+      propertyPath: fov
+      value: 
+      objectReference: {fileID: 445991971}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3655,7 +3849,7 @@ GameObject:
   - component: {fileID: 1382115824}
   - component: {fileID: 1382115825}
   - component: {fileID: 1382115826}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: tombtone_1_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4729,6 +4923,7 @@ GameObject:
   - component: {fileID: 1443497448}
   - component: {fileID: 1443497447}
   - component: {fileID: 1443497446}
+  - component: {fileID: 1443497449}
   m_Layer: 0
   m_Name: Tilemap - Collisions
   m_TagString: Untagged
@@ -6241,6 +6436,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &1443497449
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1443497444}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9809bf1345abc5648af68b3a82653f08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifier
+  m_OverrideArea: 1
+  m_Area: 1
+  m_IgnoreFromBuild: 0
+  m_AffectedAgents: ffffffff
 --- !u!1 &1737771639
 GameObject:
   m_ObjectHideFlags: 0
@@ -6252,7 +6463,7 @@ GameObject:
   - component: {fileID: 1737771640}
   - component: {fileID: 1737771641}
   - component: {fileID: 1737771642}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: tombstone_2_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6390,7 +6601,7 @@ GameObject:
   - component: {fileID: 1753171549}
   - component: {fileID: 1753171550}
   - component: {fileID: 1753171551}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: tombstone_2_0 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6528,7 +6739,7 @@ GameObject:
   - component: {fileID: 1780081268}
   - component: {fileID: 1780081269}
   - component: {fileID: 1780081270}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: tombstone_3_0 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6697,7 +6908,7 @@ GameObject:
   - component: {fileID: 1851258032}
   - component: {fileID: 1851258031}
   - component: {fileID: 1851258033}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: tombstone_quest_unfinished_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6833,7 +7044,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1862283661}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Objects
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6883,7 +7094,7 @@ GameObject:
   - component: {fileID: 1863209652}
   - component: {fileID: 1863209653}
   - component: {fileID: 1863209654}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: tombstone_4_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7021,6 +7232,7 @@ GameObject:
   - component: {fileID: 1864063873}
   - component: {fileID: 1864063875}
   - component: {fileID: 1864063874}
+  - component: {fileID: 1864063876}
   m_Layer: 0
   m_Name: Tilemap - Ground
   m_TagString: Untagged
@@ -11861,6 +12073,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &1864063876
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1864063872}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9809bf1345abc5648af68b3a82653f08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifier
+  m_OverrideArea: 1
+  m_Area: 0
+  m_IgnoreFromBuild: 0
+  m_AffectedAgents: ffffffff
 --- !u!1 &1905074247
 GameObject:
   m_ObjectHideFlags: 0
@@ -12065,7 +12293,7 @@ GameObject:
   - component: {fileID: 2009990944}
   - component: {fileID: 2009990945}
   - component: {fileID: 2009990946}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: tombtone_1_0 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12237,3 +12465,6 @@ SceneRoots:
   - {fileID: 1821025354}
   - {fileID: 435936813}
   - {fileID: 1862283661}
+  - {fileID: 445991970}
+  - {fileID: 859542289}
+  - {fileID: 200576306}
