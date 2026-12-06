@@ -1,6 +1,6 @@
 using System;
 using UnityEngine;
-
+using UnityEngine.SceneManagement;
 public static class Progression
 {
     private static int _progress = 0;
@@ -18,6 +18,9 @@ public static class Progression
     public static void IncrementProgress()
     {
         Progress++;
+        if(Progress>=3){
+            SceneManager.SceneLoad("Ending");
+        }
         PromptProgressDialog();
     }
 
