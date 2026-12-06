@@ -8,7 +8,8 @@ public class MainMenu : MonoBehaviour
  public void Credits(){
     SceneManager.LoadScene("Credits");
  }
- public void Exit(){
+ public void ExitGame(){
     Application.Quit();
+    Debug.Log("quituje");
  }
 }
